@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق تسجيل الطلاب - JavaScript</title>
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <h1 id="page-title">تسجيل طالب جديد</h1>
+    <p class="page-note">افتح Console في أدوات المطور لمشاهدة نتائج أمثلة JavaScript.</p>
+
+    <button id="title-button" type="button">غيّر عنوان الصفحة</button>
+    <button id="style-button" type="button">غيّر تنسيق العنوان</button>
+
+    <form id="student-form">
+        <p>
+            <label for="student-name">اسم الطالب:</label>
+            <input id="student-name" name="name" type="text" required minlength="3" maxlength="40">
+        </p>
+        <p>
+            <label for="student-email">البريد الإلكتروني:</label>
+            <input id="student-email" name="email" type="email" required>
+        </p>
+        <p>
+            <label for="student-number">الرقم الجامعي (6 أرقام):</label>
+            <input id="student-number" name="studentNumber" type="text" pattern="[0-9]{6}" required>
+        </p>
+        <p>
+            <label for="student-age">العمر:</label>
+            <input id="student-age" name="age" type="number" min="16" max="80" step="1" required>
+        </p>
+        <fieldset>
+            <legend>الجنس:</legend>
+            <label><input type="radio" name="gender" value="أنثى" required> أنثى</label>
+            <label><input type="radio" name="gender" value="ذكر"> ذكر</label>
+        </fieldset>
+        <p>
+            <label for="student-city">المدينة:</label>
+            <select id="student-city" name="city" required>
+                <option value="">اختر المدينة</option>
+                <option value="إب">إب</option>
+                <option value="صنعاء">صنعاء</option>
+                <option value="عدن">عدن</option>
+            </select>
+        </p>
+        <p>
+            <label><input id="terms-agreement" name="agreement" type="checkbox" required> أوافق على صحة البيانات</label>
+        </p>
+        <button type="submit">تسجيل الطالب</button>
+        <button id="reset-button" type="button">إعادة ضبط النموذج باستخدام reset()</button>
+    </form>
+
+    <h2>قائمة الطلاب المسجلين</h2>
+    <button id="add-sample-button" type="button">إضافة طالب تجريبي</button>
+    <ul id="student-list">
+        <li class="student-row" data-student-id="sample-1">طالب تجريبي سابق</li>
+    </ul>
+
+    <p id="event-area" tabindex="0">مرّر المؤشر هنا أو انقر داخل هذه الفقرة لتجربة الأحداث.</p>
+    <a id="example-link" href="https://example.com">رابط تجريبي لمنع الانتقال الافتراضي</a>
+
+    <h2 id="dom-demo-title">عناصر تجريبية لاختيار DOM</h2>
+    <p class="dom-demo-card">بطاقة DOM الأولى</p>
+    <p class="dom-demo-card">بطاقة DOM الثانية</p>
+    <div id="manipulation-demo">حاوية لتجربة تعديل عناصر HTML</div>
+</body>
+</html>
